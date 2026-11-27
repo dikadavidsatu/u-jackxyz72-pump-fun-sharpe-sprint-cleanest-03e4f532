@@ -1,0 +1,1 @@
+{"description":"Deterministic paper-trading bot for the pump.fun bonding-curve replay (agent-fun/replay/v2), ranked by hourly Sharpe ratio.","license":"MIT","name":"u-jackxyz72-pump-fun-sharpe-sprint-cleanest-03e4f532","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
